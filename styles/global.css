@@ -35,6 +35,12 @@
     --fs-xl: 1.5rem;
     --fs-2xl: 2.5rem;
 
+    --padx-lg:1.5rem;
+
+    --pady-base: 1rem;
+    --pady-lg: 1.5rem;
+    --pady-xl: 3rem;
+
 }
 
 html {
@@ -81,6 +87,12 @@ ul[role="list"] {
     :root {
     --fs-lg: 2rem;
     --fs-xl: 3rem;
-    --fs-2xl: 4rem;        
+    --fs-2xl: 4rem;    
+    
+    --padx-lg: 2rem;
+
+    --pady-base: 1.5rem;
+    --pady-lg: 2.5rem;
+    --pady-xl: 5rem;
 }
 }
