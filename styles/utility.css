@@ -17,7 +17,7 @@
 
 .container {
     --max-width: 375px;
-    width: min(var(--mas-width), 100% - var(--padx-lg) * 2);
+    width: min(var(--max-width), 100% - var(--padx-lg) * 2);
     margin-inline: auto;
    /* border: solid violet; */
 }
